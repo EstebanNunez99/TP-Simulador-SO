@@ -1,4 +1,4 @@
-PSEUDOCODIGO //para mandarle al chat que traduszca todo a python
+PSEUDOCODIGO
 AMBIENTE
 	
   registro= registro de
